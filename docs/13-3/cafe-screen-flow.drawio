@@ -1,0 +1,116 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="ページ-1" id="xqj8CwJroAFSGUzblCoI">
+    <mxGraphModel dx="1354" dy="865" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="Eerx4i-x9D3Zrn4nEUHp-11" edge="1" parent="1" source="Eerx4i-x9D3Zrn4nEUHp-1" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.75;exitY=0;exitDx=0;exitDy=0;entryX=0.75;entryY=1;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="Eerx4i-x9D3Zrn4nEUHp-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Eerx4i-x9D3Zrn4nEUHp-12" connectable="0" parent="Eerx4i-x9D3Zrn4nEUHp-11" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="「買い物を続ける」を押す" vertex="1">
+          <mxGeometry relative="1" x="-0.3385" y="-1" as="geometry">
+            <mxPoint x="9" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Eerx4i-x9D3Zrn4nEUHp-13" edge="1" parent="1" source="Eerx4i-x9D3Zrn4nEUHp-1" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.25;exitY=1;exitDx=0;exitDy=0;entryX=0.25;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="Eerx4i-x9D3Zrn4nEUHp-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Eerx4i-x9D3Zrn4nEUHp-14" connectable="0" parent="Eerx4i-x9D3Zrn4nEUHp-13" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="「支払いに進む」を押す" vertex="1">
+          <mxGeometry relative="1" x="-0.0154" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Eerx4i-x9D3Zrn4nEUHp-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="カート画面" vertex="1">
+          <mxGeometry height="40" width="120" x="110" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="Eerx4i-x9D3Zrn4nEUHp-20" edge="1" parent="1" source="Eerx4i-x9D3Zrn4nEUHp-2" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="Eerx4i-x9D3Zrn4nEUHp-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Eerx4i-x9D3Zrn4nEUHp-22" connectable="0" parent="Eerx4i-x9D3Zrn4nEUHp-20" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="「注文の状況を見る」を押す" vertex="1">
+          <mxGeometry relative="1" x="-0.0263" y="-1" as="geometry">
+            <mxPoint x="-9" y="-14" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Eerx4i-x9D3Zrn4nEUHp-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="メニュー画面" vertex="1">
+          <mxGeometry height="40" width="120" x="110" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="Eerx4i-x9D3Zrn4nEUHp-15" edge="1" parent="1" source="Eerx4i-x9D3Zrn4nEUHp-3" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="Eerx4i-x9D3Zrn4nEUHp-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Eerx4i-x9D3Zrn4nEUHp-16" connectable="0" parent="Eerx4i-x9D3Zrn4nEUHp-15" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="支払いを終える" vertex="1">
+          <mxGeometry relative="1" x="-0.0108" y="-1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Eerx4i-x9D3Zrn4nEUHp-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="支払いの画面" vertex="1">
+          <mxGeometry height="40" width="120" x="110" y="410" as="geometry" />
+        </mxCell>
+        <mxCell id="Eerx4i-x9D3Zrn4nEUHp-17" edge="1" parent="1" source="Eerx4i-x9D3Zrn4nEUHp-4" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.25;exitY=0;exitDx=0;exitDy=0;entryX=0.25;entryY=1;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="Eerx4i-x9D3Zrn4nEUHp-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Eerx4i-x9D3Zrn4nEUHp-18" connectable="0" parent="Eerx4i-x9D3Zrn4nEUHp-17" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="「注文の状況を見る」を押す" vertex="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Eerx4i-x9D3Zrn4nEUHp-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="注文完了画面" vertex="1">
+          <mxGeometry height="40" width="120" x="530" y="410" as="geometry" />
+        </mxCell>
+        <mxCell id="Eerx4i-x9D3Zrn4nEUHp-19" edge="1" parent="1" source="Eerx4i-x9D3Zrn4nEUHp-5" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=1;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="Eerx4i-x9D3Zrn4nEUHp-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Eerx4i-x9D3Zrn4nEUHp-21" connectable="0" parent="Eerx4i-x9D3Zrn4nEUHp-19" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="「メニューに戻る」を押す" vertex="1">
+          <mxGeometry relative="1" x="-0.2093" y="-1" as="geometry">
+            <mxPoint x="26" y="20" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Eerx4i-x9D3Zrn4nEUHp-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="注文状況画面" vertex="1">
+          <mxGeometry height="40" width="120" x="530" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="Eerx4i-x9D3Zrn4nEUHp-28" edge="1" parent="1" source="Eerx4i-x9D3Zrn4nEUHp-6" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.25;exitDx=0;exitDy=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="Eerx4i-x9D3Zrn4nEUHp-7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Eerx4i-x9D3Zrn4nEUHp-30" connectable="0" parent="Eerx4i-x9D3Zrn4nEUHp-28" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="注文を選ぶ" vertex="1">
+          <mxGeometry relative="1" x="-0.5222" as="geometry">
+            <mxPoint x="-12" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Eerx4i-x9D3Zrn4nEUHp-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="注文一覧画面" vertex="1">
+          <mxGeometry height="40" width="120" x="110" y="550" as="geometry" />
+        </mxCell>
+        <mxCell id="Eerx4i-x9D3Zrn4nEUHp-29" edge="1" parent="1" source="Eerx4i-x9D3Zrn4nEUHp-7" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.75;exitDx=0;exitDy=0;entryX=1;entryY=0.75;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="Eerx4i-x9D3Zrn4nEUHp-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Eerx4i-x9D3Zrn4nEUHp-31" connectable="0" parent="Eerx4i-x9D3Zrn4nEUHp-29" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="「受け渡し済みにする」を押す" vertex="1">
+          <mxGeometry relative="1" x="-0.1444" y="2" as="geometry">
+            <mxPoint x="18" y="-2" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Eerx4i-x9D3Zrn4nEUHp-7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="注文詳細画面" vertex="1">
+          <mxGeometry height="40" width="120" x="530" y="550" as="geometry" />
+        </mxCell>
+        <mxCell id="Eerx4i-x9D3Zrn4nEUHp-9" edge="1" parent="1" source="Eerx4i-x9D3Zrn4nEUHp-2" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.25;exitY=1;exitDx=0;exitDy=0;entryX=0.25;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="Eerx4i-x9D3Zrn4nEUHp-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Eerx4i-x9D3Zrn4nEUHp-10" connectable="0" parent="Eerx4i-x9D3Zrn4nEUHp-9" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="「カートに入れる」を押す" vertex="1">
+          <mxGeometry relative="1" x="-0.0615" as="geometry">
+            <mxPoint x="-10" y="-21" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Eerx4i-x9D3Zrn4nEUHp-25" edge="1" parent="1" source="Eerx4i-x9D3Zrn4nEUHp-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;innerLoopWaypoints=1;exitX=1;exitY=0.25;exitDx=0;exitDy=0;entryX=1;entryY=0.75;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="Eerx4i-x9D3Zrn4nEUHp-5">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="740" y="250" />
+              <mxPoint x="740" y="270" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Eerx4i-x9D3Zrn4nEUHp-26" connectable="0" parent="Eerx4i-x9D3Zrn4nEUHp-25" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="「注文を取り消す」を押す" vertex="1">
+          <mxGeometry relative="1" x="0.0014" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
