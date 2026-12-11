@@ -1,0 +1,78 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="ページ-1" id="FdJHpLq-dxQndTBseQ5e">
+    <mxGraphModel dx="1125" dy="719" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="GXH-f0LKR0LTHC6kWom6-5" edge="1" parent="1" source="GXH-f0LKR0LTHC6kWom6-1" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="GXH-f0LKR0LTHC6kWom6-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="GXH-f0LKR0LTHC6kWom6-22" connectable="0" parent="GXH-f0LKR0LTHC6kWom6-5" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="支払いが済んだ知らせが届く" vertex="1">
+          <mxGeometry relative="1" x="-0.0593" y="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GXH-f0LKR0LTHC6kWom6-17" edge="1" parent="1" source="GXH-f0LKR0LTHC6kWom6-1" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.25;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="GXH-f0LKR0LTHC6kWom6-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="GXH-f0LKR0LTHC6kWom6-20" connectable="0" parent="GXH-f0LKR0LTHC6kWom6-17" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="支払いが済まないまま終わる" vertex="1">
+          <mxGeometry relative="1" x="-0.0732" y="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GXH-f0LKR0LTHC6kWom6-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="支払い待ち" vertex="1">
+          <mxGeometry height="40" width="120" x="200" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="GXH-f0LKR0LTHC6kWom6-6" edge="1" parent="1" source="GXH-f0LKR0LTHC6kWom6-2" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="GXH-f0LKR0LTHC6kWom6-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="GXH-f0LKR0LTHC6kWom6-23" connectable="0" parent="GXH-f0LKR0LTHC6kWom6-6" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="店員が受け渡し済みにする" vertex="1">
+          <mxGeometry relative="1" x="-0.0774" y="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GXH-f0LKR0LTHC6kWom6-19" edge="1" parent="1" source="GXH-f0LKR0LTHC6kWom6-2" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.75;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="GXH-f0LKR0LTHC6kWom6-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="GXH-f0LKR0LTHC6kWom6-21" connectable="0" parent="GXH-f0LKR0LTHC6kWom6-19" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="お客さまが取り消す" vertex="1">
+          <mxGeometry relative="1" x="-0.0246" y="2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GXH-f0LKR0LTHC6kWom6-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="受け取り前" vertex="1">
+          <mxGeometry height="40" width="120" x="200" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="GXH-f0LKR0LTHC6kWom6-14" edge="1" parent="1" source="GXH-f0LKR0LTHC6kWom6-3" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="GXH-f0LKR0LTHC6kWom6-11">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="GXH-f0LKR0LTHC6kWom6-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="受け渡し済み" vertex="1">
+          <mxGeometry height="40" width="120" x="200" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="GXH-f0LKR0LTHC6kWom6-15" edge="1" parent="1" source="GXH-f0LKR0LTHC6kWom6-4" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="GXH-f0LKR0LTHC6kWom6-9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="GXH-f0LKR0LTHC6kWom6-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="取り消し済み" vertex="1">
+          <mxGeometry height="40" width="120" x="520" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="GXH-f0LKR0LTHC6kWom6-16" edge="1" parent="1" source="GXH-f0LKR0LTHC6kWom6-8" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="GXH-f0LKR0LTHC6kWom6-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="GXH-f0LKR0LTHC6kWom6-8" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#000000;" value="" vertex="1">
+          <mxGeometry height="40" width="40" x="240" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="GXH-f0LKR0LTHC6kWom6-9" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="" vertex="1">
+          <mxGeometry height="40" width="40" x="560" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="GXH-f0LKR0LTHC6kWom6-11" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="" vertex="1">
+          <mxGeometry height="40" width="40" x="240" y="520" as="geometry" />
+        </mxCell>
+        <mxCell id="GXH-f0LKR0LTHC6kWom6-12" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#000000;" value="" vertex="1">
+          <mxGeometry height="25" width="25" x="567.5" y="347.5" as="geometry" />
+        </mxCell>
+        <mxCell id="GXH-f0LKR0LTHC6kWom6-13" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#000000;" value="" vertex="1">
+          <mxGeometry height="25" width="25" x="247.5" y="527.5" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
