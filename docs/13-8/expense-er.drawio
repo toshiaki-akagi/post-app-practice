@@ -1,0 +1,32 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="ページ-1" id="crLbNa-SIcDJXz1cMfi4">
+    <mxGraphModel dx="934" dy="597" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="378ASQZhkGMER8gytF-L-3" edge="1" parent="1" source="378ASQZhkGMER8gytF-L-1" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.25;exitY=1;exitDx=0;exitDy=0;entryX=0.25;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;startArrow=ERmandOne;startFill=0;endArrow=ERzeroToMany;endFill=0;" target="378ASQZhkGMER8gytF-L-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="378ASQZhkGMER8gytF-L-5" connectable="0" parent="378ASQZhkGMER8gytF-L-3" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="1人の社員は、&lt;div&gt;複数の申請を出す&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.07" as="geometry">
+            <mxPoint y="7" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="378ASQZhkGMER8gytF-L-4" edge="1" parent="1" source="378ASQZhkGMER8gytF-L-1" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.75;exitY=1;exitDx=0;exitDy=0;entryX=0.75;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;startArrow=ERzeroToOne;startFill=0;endArrow=ERzeroToMany;endFill=0;" target="378ASQZhkGMER8gytF-L-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="378ASQZhkGMER8gytF-L-7" connectable="0" parent="378ASQZhkGMER8gytF-L-4" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="1人の承認者は、&lt;div&gt;複数の申請を判断する&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.03" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="378ASQZhkGMER8gytF-L-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="users" vertex="1">
+          <mxGeometry height="40" width="280" x="280" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="378ASQZhkGMER8gytF-L-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="expenses" vertex="1">
+          <mxGeometry height="40" width="280" x="280" y="320" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
