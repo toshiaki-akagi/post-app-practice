@@ -1,0 +1,120 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="ページ-1" id="eCzsn1sNH474eWeCCBhv">
+    <mxGraphModel dx="934" dy="597" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="aYSefxnkydR2pM-Wy42B-10" edge="1" parent="1" source="aYSefxnkydR2pM-Wy42B-1" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.25;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="aYSefxnkydR2pM-Wy42B-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="aYSefxnkydR2pM-Wy42B-19" connectable="0" parent="aYSefxnkydR2pM-Wy42B-10" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="申請者としてログインする" vertex="1">
+          <mxGeometry relative="1" x="-0.0421" y="-1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aYSefxnkydR2pM-Wy42B-11" edge="1" parent="1" source="aYSefxnkydR2pM-Wy42B-1" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.75;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="aYSefxnkydR2pM-Wy42B-8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="aYSefxnkydR2pM-Wy42B-21" connectable="0" parent="aYSefxnkydR2pM-Wy42B-11" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="承認者としてログインする" vertex="1">
+          <mxGeometry relative="1" x="-0.0765" y="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aYSefxnkydR2pM-Wy42B-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="ログイン画面" vertex="1">
+          <mxGeometry height="40" width="160" x="40" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="aYSefxnkydR2pM-Wy42B-5" edge="1" parent="1" source="aYSefxnkydR2pM-Wy42B-2" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.25;exitDx=0;exitDy=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="aYSefxnkydR2pM-Wy42B-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="aYSefxnkydR2pM-Wy42B-22" connectable="0" parent="aYSefxnkydR2pM-Wy42B-5" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="「新しく申請する」を押す" vertex="1">
+          <mxGeometry relative="1" x="-0.005" y="1" as="geometry">
+            <mxPoint y="1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aYSefxnkydR2pM-Wy42B-18" edge="1" parent="1" source="aYSefxnkydR2pM-Wy42B-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.75;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="aYSefxnkydR2pM-Wy42B-4">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="400" y="40" />
+              <mxPoint x="720" y="40" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aYSefxnkydR2pM-Wy42B-24" connectable="0" parent="aYSefxnkydR2pM-Wy42B-18" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="差し戻された申請を選ぶ" vertex="1">
+          <mxGeometry relative="1" x="-0.0025" as="geometry">
+            <mxPoint y="1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aYSefxnkydR2pM-Wy42B-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="申請一覧画面" vertex="1">
+          <mxGeometry height="40" width="160" x="280" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="aYSefxnkydR2pM-Wy42B-14" edge="1" parent="1" source="aYSefxnkydR2pM-Wy42B-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.25;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="aYSefxnkydR2pM-Wy42B-2">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="680" y="160" />
+              <mxPoint x="360" y="160" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aYSefxnkydR2pM-Wy42B-25" connectable="0" parent="aYSefxnkydR2pM-Wy42B-14" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="「やめる」を押す" vertex="1">
+          <mxGeometry relative="1" x="0.0025" y="1" as="geometry">
+            <mxPoint x="1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aYSefxnkydR2pM-Wy42B-15" edge="1" parent="1" source="aYSefxnkydR2pM-Wy42B-4" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.75;exitDx=0;exitDy=0;entryX=1;entryY=0.75;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="aYSefxnkydR2pM-Wy42B-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="aYSefxnkydR2pM-Wy42B-23" connectable="0" parent="aYSefxnkydR2pM-Wy42B-15" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="「提出する」を押す" vertex="1">
+          <mxGeometry relative="1" x="0.005" as="geometry">
+            <mxPoint x="1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aYSefxnkydR2pM-Wy42B-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="申請作成画面" vertex="1">
+          <mxGeometry height="40" width="160" x="640" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="aYSefxnkydR2pM-Wy42B-7" edge="1" parent="1" source="aYSefxnkydR2pM-Wy42B-8" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.25;exitDx=0;exitDy=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="aYSefxnkydR2pM-Wy42B-9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="aYSefxnkydR2pM-Wy42B-26" connectable="0" parent="aYSefxnkydR2pM-Wy42B-7" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="申請を選ぶ" vertex="1">
+          <mxGeometry relative="1" x="0.005" y="1" as="geometry">
+            <mxPoint y="1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aYSefxnkydR2pM-Wy42B-13" edge="1" parent="1" source="aYSefxnkydR2pM-Wy42B-8" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.25;exitY=0;exitDx=0;exitDy=0;entryX=0.25;entryY=1;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="aYSefxnkydR2pM-Wy42B-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="aYSefxnkydR2pM-Wy42B-20" connectable="0" parent="aYSefxnkydR2pM-Wy42B-13" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="「自分の申請」を押す" vertex="1">
+          <mxGeometry relative="1" x="0.0306" as="geometry">
+            <mxPoint x="1" y="1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aYSefxnkydR2pM-Wy42B-8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="承認待ち一覧画面" vertex="1">
+          <mxGeometry height="40" width="160" x="280" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="aYSefxnkydR2pM-Wy42B-16" edge="1" parent="1" source="aYSefxnkydR2pM-Wy42B-9" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.75;exitDx=0;exitDy=0;entryX=1;entryY=0.75;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="aYSefxnkydR2pM-Wy42B-8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="aYSefxnkydR2pM-Wy42B-27" connectable="0" parent="aYSefxnkydR2pM-Wy42B-16" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="「承認する」を押す" vertex="1">
+          <mxGeometry relative="1" x="-0.015" as="geometry">
+            <mxPoint x="1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aYSefxnkydR2pM-Wy42B-17" edge="1" parent="1" source="aYSefxnkydR2pM-Wy42B-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.25;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="aYSefxnkydR2pM-Wy42B-8">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="680" y="560" />
+              <mxPoint x="360" y="560" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aYSefxnkydR2pM-Wy42B-28" connectable="0" parent="aYSefxnkydR2pM-Wy42B-17" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="「差し戻す」を押す" vertex="1">
+          <mxGeometry relative="1" x="0.0025" as="geometry">
+            <mxPoint x="1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aYSefxnkydR2pM-Wy42B-9" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="申請詳細画面" vertex="1">
+          <mxGeometry height="40" width="160" x="640" y="480" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

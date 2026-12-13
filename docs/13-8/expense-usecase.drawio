@@ -1,0 +1,58 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="ページ-1" id="7FRbea4LP8HREiNQnTO7">
+    <mxGraphModel dx="934" dy="597" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="DWvSgc7uaTsrXZ64RGyC-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;verticalAlign=top;" value="経費精算アプリ" vertex="1">
+          <mxGeometry height="470" width="360" x="240" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="DWvSgc7uaTsrXZ64RGyC-13" edge="1" parent="1" source="DWvSgc7uaTsrXZ64RGyC-2" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=none;endFill=0;" target="DWvSgc7uaTsrXZ64RGyC-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="DWvSgc7uaTsrXZ64RGyC-14" edge="1" parent="1" source="DWvSgc7uaTsrXZ64RGyC-2" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=none;endFill=0;" target="DWvSgc7uaTsrXZ64RGyC-9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="DWvSgc7uaTsrXZ64RGyC-15" edge="1" parent="1" source="DWvSgc7uaTsrXZ64RGyC-2" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=none;endFill=0;" target="DWvSgc7uaTsrXZ64RGyC-12">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="DWvSgc7uaTsrXZ64RGyC-2" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;labelPerimeter=1;" value="申請者" vertex="1">
+          <mxGeometry height="60" width="30" x="90" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="DWvSgc7uaTsrXZ64RGyC-16" edge="1" parent="1" source="DWvSgc7uaTsrXZ64RGyC-3" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=none;endFill=0;" target="DWvSgc7uaTsrXZ64RGyC-10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="DWvSgc7uaTsrXZ64RGyC-17" edge="1" parent="1" source="DWvSgc7uaTsrXZ64RGyC-3" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=none;endFill=0;" target="DWvSgc7uaTsrXZ64RGyC-11">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="DWvSgc7uaTsrXZ64RGyC-18" edge="1" parent="1" source="DWvSgc7uaTsrXZ64RGyC-3" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=none;endFill=0;" target="DWvSgc7uaTsrXZ64RGyC-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="DWvSgc7uaTsrXZ64RGyC-19" edge="1" parent="1" source="DWvSgc7uaTsrXZ64RGyC-3" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=none;endFill=0;" target="DWvSgc7uaTsrXZ64RGyC-9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="DWvSgc7uaTsrXZ64RGyC-20" edge="1" parent="1" source="DWvSgc7uaTsrXZ64RGyC-3" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=none;endFill=0;" target="DWvSgc7uaTsrXZ64RGyC-12">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="DWvSgc7uaTsrXZ64RGyC-3" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;labelPerimeter=1;" value="承認者" vertex="1">
+          <mxGeometry height="60" width="30" x="720" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="DWvSgc7uaTsrXZ64RGyC-4" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="経費を申請する" vertex="1">
+          <mxGeometry height="60" width="258" x="285" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="DWvSgc7uaTsrXZ64RGyC-9" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="申請状況を確認する" vertex="1">
+          <mxGeometry height="60" width="258" x="285" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="DWvSgc7uaTsrXZ64RGyC-10" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="申請を承認する" vertex="1">
+          <mxGeometry height="60" width="258" x="285" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="DWvSgc7uaTsrXZ64RGyC-11" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="申請を差し戻す" vertex="1">
+          <mxGeometry height="60" width="258" x="285" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="DWvSgc7uaTsrXZ64RGyC-12" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="差し戻された申請を出し直す" vertex="1">
+          <mxGeometry height="60" width="258" x="285" y="410" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
